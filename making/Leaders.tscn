@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://vmcg6740pkri"]
+
+[ext_resource type="Script" uid="uid://pndglj3tquhy" path="res://Leaders.cs" id="1_vw6tv"]
+
+[node name="Leaders" type="Node2D"]
+script = ExtResource("1_vw6tv")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
