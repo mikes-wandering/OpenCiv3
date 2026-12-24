@@ -25,6 +25,9 @@ public static class GamePaths {
 			}
 			return _baseDir;
 		}
+		set {
+			_baseDir = value;
+		}
 	}
 
 	public static GameMode.Config GameMode {

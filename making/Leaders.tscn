@@ -2,9 +2,11 @@
 
 [ext_resource type="Script" uid="uid://pndglj3tquhy" path="res://Leaders.cs" id="1_vw6tv"]
 
-[node name="Leaders" type="Node2D"]
+[node name="Leaders" type="Node2D" node_paths=PackedStringArray("gridContainer")]
 script = ExtResource("1_vw6tv")
+gridContainer = NodePath("GridContainer")
 
 [node name="GridContainer" type="GridContainer" parent="."]
 offset_right = 40.0
 offset_bottom = 40.0
+columns = 8

@@ -23,7 +23,7 @@ function leader_heads:map_object_to_sprite(player_or_civ)
     path = path,
     crop_region = { xOffset, yOffset, IMAGE_SIZE, IMAGE_SIZE },
     shadows = false,
-    transparent_color_indexes = { 255 },
+    transparent_color_indexes = { 254, 255 },
   }
 end
 
